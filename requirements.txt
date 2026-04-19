@@ -1,0 +1,12 @@
+# Install into your CosyVoice venv:
+#   source /path/to/CosyVoice/venv/bin/activate
+#   pip install -r requirements.txt
+
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+openai-whisper
+
+# torch and torchaudio are already installed in the CosyVoice venv.
+# If setting up a fresh venv, install them first per https://pytorch.org/get-started/locally/
